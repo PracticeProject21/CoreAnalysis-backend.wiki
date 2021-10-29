@@ -3,7 +3,7 @@
 ### `/api/report/`
 **Input**
 
-_query_:
+_params_:
 | name | values |
 | ---- | ------ |
 | type | `sun`, `ultraviolet` | 
