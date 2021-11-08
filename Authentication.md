@@ -50,6 +50,7 @@ _Response codes:_
 
 ### POST `/users/`
 Создать пользователя
+
 _Body params:_
 | params | description |
 | ------ | ----------- |
@@ -63,12 +64,12 @@ _Response codes:_
 | 201  | Успешное создание пользователя |
 | 401  | Не авторизован |
 | 403  | Доступ заблокирован. Только для администраторов |
-| 404  | Пользователь с таким `user_id` не найден |
 | 409  | Пользователь с таким именем уже существует |
 | 422  | Имя или пароль не были переданы |
 
 ### GET `/users/my/`
 Информация о себе
+
 _Response_:
 * `user_id`: int
 * `name`: String
@@ -82,6 +83,7 @@ _Response codes:_
 
 ### GET `/users/<int:user_id>/`
 Информация о данном пользователе
+
 _Response_:
 * `user_id`: int
 * `name`: String
@@ -97,6 +99,7 @@ _Response codes:_
 
 ### PATCH `/users/<int:user_id>/`
 Редактировать информацию о данном пользователе
+
 _Body params:_
 | params | description |
 | ------ | ----------- |
