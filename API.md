@@ -13,64 +13,74 @@ _params_:
 _JSON example_:
 ```json
 {
-  "report_id": 1,
-  "photo": "https://i.picsum.photos/id/1031/200/3000.jpg?hmac=c28LIVtJE8EpnqWXFYrnfeS-nPWafthF-XkQN4DHHg8",
-  "photo_type": "sun",
-  "segments": 
-  [
-    {
-      "segment_id": 1,
-      "percent": 0.36,
-      "properties": 
-          [
-            {
-              "name": "sun_type",
-              "title": "Тип",
-              "value": 
-              {
-                "name": "formation",
-                "title": "Порода"
-              }
-            },
-            {
-              "name": "formation_type",
-              "title": "Тип",
-              "value":
-              {
-                "name": "sandstone",
-                "title": "Песчанник"
-              }
-            }
-            
-          ]
-    },
-    {
-      "segment_id": 2,
-      "percent": 0.64,
-      "properties": 
-          [
-            {
-              "name": "sun_type",
-              "title": "Тип",
-              "value": 
-              {
-                "name": "destruction",
-                "title": "Разрушенность"
-              }
-            },
-            {
-              "name": "destruction_type",
-              "title": "Тип",
-              "value":
-              {
-                "name": "fault",
-                "title": "Разлом"
-              }
-            }
-            
-          ]
-    }
-  ]
+    "report_id": 1,
+    "photo_type": "sun",
+    "photo_name": "0003251d_768a_457d_8465_06198b4094d3",
+    "photo_url": "https://i.picsum.photos/id/240/200/1000.jpg?hmac=ptyFF2N6tMTLdjUc497Svv_atTmY_xPRY5qyYkJeXoA",
+    "segments": [
+        {
+            "segment_id": 1,
+            "offset": 0.0,
+            "len": 0.16666666666666666,
+            "properties": [
+                {
+                    "name": "photo_type",
+                    "title": "Тип фотографии",
+                    "value": {
+                        "name": "sun",
+                        "title": "Дневной свет"
+                    }
+                },
+                {
+                    "name": "sun_type",
+                    "title": "Тип",
+                    "value": {
+                        "name": "destruction",
+                        "title": "Разрушенность"
+                    }
+                },
+                {
+                    "name": "destr_kind",
+                    "title": "Вид",
+                    "value": {
+                        "name": "fault",
+                        "title": "Разлом"
+                    }
+                }
+            ]
+        },
+        {
+            "segment_id": 2,
+            "offset": 0.16666666666666666,
+            "len": 0.833333333333333,
+            "properties": [
+                {
+                    "name": "photo_type",
+                    "title": "Тип фотографии",
+                    "value": {
+                        "name": "sun",
+                        "title": "Дневной свет"
+                    }
+                },
+                {
+                    "name": "sun_type",
+                    "title": "Тип",
+                    "value": {
+                        "name": "destruction",
+                        "title": "Разрушенность"
+                    }
+                },
+                {
+                    "name": "destr_kind",
+                    "title": "Вид",
+                    "value": {
+                        "name": "fault",
+                        "title": "Разлом"
+                    }
+                }
+            ]
+        }
+    ]
 }
 ```
 
