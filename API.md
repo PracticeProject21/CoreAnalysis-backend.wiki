@@ -103,7 +103,7 @@ _Answer:_
         * `title`: String, отображаемое название
     
 
- ## Report API
+## Report API
 Методы для работы с отчётами 
 ### GET `/api/reports/`
 Получить список всех отчётов
@@ -136,5 +136,20 @@ _Response codes_:
 | 204  | OK |
 | 401  | Unauthorized |
 | 403  | Permission denied|
+| 404  | Not Found |
+
+### POST `/api/reports/{report_id}/add_segment/`
+Создать новый пустой сегмент в конце списка.
+_Только для автора отчёта_ 
+
+_Response JSON_:
+**Segment object**
+
+_Response codes_:
+| code | descroption |
+| ---- | ----------- |
+| 201  | Created |
+| 401  | Unauthorized |
+| 403  | Permission denied |
 | 404  | Not Found |
 
