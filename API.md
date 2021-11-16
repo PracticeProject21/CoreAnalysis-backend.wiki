@@ -1,9 +1,9 @@
 # API
-## Получение отчёта
+## Получение-отчёта
 ### POST `/api/report/`
 **Input**
 
-_params_:
+_Query params_:
 | name | values |
 | ---- | ------ |
 | type | `sun`, `ultraviolet` | 
@@ -84,7 +84,7 @@ _JSON example_:
 }
 ```
 
-## Получение доступных свойств
+## Получение-доступных-свойств
 ### GET `/api/fields/`
 
 Возвращает список доступных свойств на основании переданных параметров.
@@ -103,4 +103,38 @@ _Answer:_
         * `title`: String, отображаемое название
     
 
- 
+ ## Report API
+Методы для работы с отчётами 
+### GET `/api/reports/`
+Получить список всех отчётов
+
+> TODO:
+> _Query params_:
+> | name | values | description |
+> | ---- | ------ | --------------------|
+> | my   | `true`, `false` | Только мои отчёты | 
+
+_Response json_:
+Список объектов, аналогичных **POST `/api/report/`**
+
+### GET `/api/reports/{report_id}/`
+Получить конкретный отчёт
+
+_Response codes_:
+| code | descroption |
+| ---- | ----------- |
+| 200  | OK |
+| 401  | Unauthorized |
+| 404  | Not Found |
+
+### DELETE`/api/reports/{report_id}/`
+Удалить конкретный отчёт
+
+_Response codes_:
+| code | descroption |
+| ---- | ----------- |
+| 204  | OK |
+| 401  | Unauthorized |
+| 403  | Permission denied|
+| 404  | Not Found |
+
