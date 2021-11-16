@@ -153,3 +153,31 @@ _Response codes_:
 | 403  | Permission denied |
 | 404  | Not Found |
 
+### PUT `/api/segments/{segment_id}/`
+Редактировать сегмент.
+_Только для автора отчёта_ 
+
+_Body params_:
+| name | values | description |
+| ---- | ------ | --------------------|
+| offset | float `[0, 1]` | Позиция начала семента | 
+| properties | Object | Описание свойств| 
+
+#### Как описывать свойства
+Объект с описанием свойств имеет следующий вид:
+```
+{
+    "имя свойства": "имя значения свойства",
+    "имя свойства": "имя значения свойства",
+    ...
+}
+```
+
+_Response codes_:
+| code | descroption |
+| ---- | ----------- |
+| 204  | Updated |
+| 401  | Unauthorized |
+| 403  | Permission denied |
+| 404  | Not Found |
+
