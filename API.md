@@ -138,7 +138,7 @@ _Response codes_:
 | 403  | Permission denied|
 | 404  | Not Found |
 
-### GET'/api/reports/{report_id}/file/'
+### GET`/api/reports/{report_id}/file/`
 Получить файл с описанием отчёта
 
 _Response codes_:
