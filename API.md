@@ -192,3 +192,13 @@ _Response codes_:
 | 401  | Unauthorized |
 | 403  | Permission denied|
 | 404  | Not Found |
+
+### GET'/reports/<int:report_id>/'
+Получить файл с описанием отчёта
+
+_Response codes_:
+| code | descroption |
+| ---- | ----------- |
+| 200  | OK |
+| 401  | Unauthorized |
+| 404  | Not Found |
