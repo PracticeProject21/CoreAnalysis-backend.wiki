@@ -138,6 +138,16 @@ _Response codes_:
 | 403  | Permission denied|
 | 404  | Not Found |
 
+### GET'/api/reports/{report_id}/file/'
+Получить файл с описанием отчёта
+
+_Response codes_:
+| code | descroption |
+| ---- | ----------- |
+| 200  | OK |
+| 401  | Unauthorized |
+| 404  | Not Found |
+
 ### POST `/api/reports/{report_id}/add_segment/`
 Создать новый пустой сегмент в конце списка.
 _Только для автора отчёта_ 
@@ -191,14 +201,4 @@ _Response codes_:
 | 204  | OK |
 | 401  | Unauthorized |
 | 403  | Permission denied|
-| 404  | Not Found |
-
-### GET'/reports/<int:report_id>/'
-Получить файл с описанием отчёта
-
-_Response codes_:
-| code | descroption |
-| ---- | ----------- |
-| 200  | OK |
-| 401  | Unauthorized |
 | 404  | Not Found |
