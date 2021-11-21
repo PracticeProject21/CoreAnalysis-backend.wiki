@@ -174,10 +174,21 @@ _Body params_:
 ```
 
 _Response codes_:
-| code | descroption |
+| code | description |
 | ---- | ----------- |
 | 204  | Updated |
 | 401  | Unauthorized |
 | 403  | Permission denied |
 | 404  | Not Found |
 
+
+### DELETE`/api/segments/{segment_id}/`
+Удалить конкретный сегмент
+
+_Response codes_:
+| code | description |
+| ---- | ----------- |
+| 204  | OK |
+| 401  | Unauthorized |
+| 403  | Permission denied|
+| 404  | Not Found |
